@@ -1,0 +1,15 @@
+.navbar {
+  background: #282c34;
+  padding: 1rem;
+  text-align: center;
+}
+
+.navbar a {
+  margin: 0 1rem;
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a.active {
+  border-bottom: 2px solid #020c0f;
+}
